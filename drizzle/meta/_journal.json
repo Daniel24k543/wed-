@@ -43,6 +43,13 @@
       "when": 1763157162281,
       "tag": "0005_brown_terrax",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1763613700530,
+      "tag": "0006_cooing_silhouette",
+      "breakpoints": true
     }
   ]
 }

@@ -170,7 +170,7 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-pink-50 overflow-hidden">
       {/* Navigation */}
-      <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+      <nav className={`w-full transition-all duration-300 ${
         isScrolled ? "bg-white/95 backdrop-blur shadow-lg" : "bg-transparent"
       }`}>
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">

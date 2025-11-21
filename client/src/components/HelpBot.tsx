@@ -92,7 +92,7 @@ export default function HelpBot() {
     <>
       {/* Chat Widget */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 w-96 h-[600px] bg-white rounded-2xl shadow-2xl flex flex-col z-40 border-2 border-indigo-200">
+        <div className="fixed bottom-24 right-6 w-80 h-[450px] bg-white rounded-2xl shadow-2xl flex flex-col z-40 border-2 border-indigo-200">
           {/* Header */}
           <div className="bg-gradient-to-r from-indigo-600 to-pink-600 text-white p-6 rounded-t-2xl flex justify-between items-center">
             <div className="flex items-center gap-3">
